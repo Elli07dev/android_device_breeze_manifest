@@ -12,4 +12,7 @@
     <!-- Xiaomi Hardware HALs -->
     <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
 
+    <!-- Signing Keys -->
+    <project path="vendor/lineage-priv/keys" name="android_signing_keys" remote="elli" revision="main" />
+
 </manifest>
