@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <remote name="elli" fetch="https://github.com/Elli07dev" />
+    <remote name="github" fetch="https://github.com" />
 
     <!-- Xiaomi breeze Device, Kernel and Vendor -->
     <project path="device/xiaomi/breeze" name="device_xiaomi_breeze" remote="elli" revision="lineage-23.2" />
